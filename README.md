@@ -1,36 +1,108 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📰 News Explorer
 
-## Getting Started
+A modern news search application built with **Next.js** and **React** that allows users to search for the latest news articles using the **NewsAPI**. The application fetches real-time news based on user keywords and presents them in a clean, responsive interface.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## 🚀 Live Features
+
+* 🔍 Search news by keyword
+* 🌐 Fetch real-time news using NewsAPI
+* 📰 Display article title, source, image, and description
+* ⚡ Loading state while fetching data
+* ❌ Proper error handling
+* 🚫 Empty search validation
+* 📱 Responsive UI
+
+---
+
+## 🛠 Tech Stack
+
+* Next.js
+* React
+* JavaScript (ES6+)
+* Fetch API
+* HTML
+* CSS
+
+---
+
+## 📂 Project Structure
+
+```
+News-Explorer-App/
+│
+├── app/
+├── components/
+├── public/
+├── package.json
+├── README.md
+└── ...
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## ⚙️ Installation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+git clone https://github.com/Quanta1910/News-Explorer-App.git
 
-## Learn More
+cd News-Explorer-App
 
-To learn more about Next.js, take a look at the following resources:
+npm install
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The application will start on:
 
-## Deploy on Vercel
+```
+http://localhost:3000
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🌍 API Used
+
+This project uses the **NewsAPI** to fetch the latest news articles.
+
+---
+
+## 📚 What I Learned
+
+While building this project, I practiced:
+
+* React Hooks
+* useState
+* Client Components in Next.js
+* API Integration
+* Fetch API
+* Async/Await
+* Error Handling
+* Conditional Rendering
+* State Management
+* Form Validation
+* Dynamic UI Updates
+
+---
+
+## 🚀 Future Improvements
+
+* Category-wise News
+* Pagination
+* Infinite Scrolling
+* Dark Mode
+* Bookmark Articles
+* Search History
+* Debounced Search
+* Better Responsive Design
+
+---
+
+## 👨‍💻 Author
+
+**Dhruv Gupta**
+
+Built while learning **React, Next.js, API Integration, and State Management**.
+
+⭐ If you found this project useful, consider giving the repository a star.
